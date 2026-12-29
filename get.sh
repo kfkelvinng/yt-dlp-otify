@@ -25,7 +25,7 @@ cd "$here"
 }
 
 if _ytdlp_otify_get; then
-if [ "${BASH_SOURCE[0]}" != "$0" ]; then
+if [ -n "${BASH_SOURCE[0]}" ] && [ "${BASH_SOURCE[0]}" != "$0" ]; then
 echo "Done. yt, ytdmo and cdd are ready in this shell."
 else
 echo "Done. Open a new Termux session (or run: source ~/.bash_profile) to use yt, ytdmo and cdd."
