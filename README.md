@@ -46,6 +46,26 @@ then run `install.sh`.
 
 ## Usage
 
-- `ytdmo` — download the playlist as audio into `/storage/emulated/0/Music/otaku`
+- `ytdmo` — sample playlist: downloads it as audio into `/storage/emulated/0/Music/otaku`
+- `ytpl audio|video <folder> '<playlist url>'` — download any playlist into a folder,
+  as audio only or as video up to 720p
+- `ytd_add <name> audio|video <folder> '<playlist url>'` — save your own playlist as a command
 - `yt '<url>'` — download a video at up to 720p (keep the quotes if the URL contains `&`)
 - `cdd` — `cd` to `/storage/emulated/0/Download`
+
+Each folder keeps a `da.txt` list of downloaded videos, so running a playlist
+command again only fetches new ones.
+
+## Your own playlists
+
+Save a playlist once, then run it by name:
+
+```
+ytd_add ytd_my_rock audio /storage/emulated/0/Music/rock 'https://www.youtube.com/playlist?list=...'
+ytd_my_rock
+```
+
+Use `video` instead of `audio` to keep the video. Running `ytd_add` again with
+the same name replaces that command. The commands are saved in
+`~/.config/yt-dlp-otify/playlists.sh`, which updates never touch; edit or delete
+lines there to change or remove them.
