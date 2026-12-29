@@ -19,9 +19,15 @@ To update to the latest version later:
 source ~/yt-dlp-otify/get.sh
 ```
 
-This downloads the latest scripts again, re-runs `setup.sh` and `install.sh`,
-and loads the new commands into the current shell. Running it again never adds
+This downloads the latest scripts again and re-runs `install.sh`, which loads the new commands into the current shell. Running it again never adds
 a second line to `~/.bash_profile`.
+
+Updating skips `setup.sh` (and its `pkg upgrade`) when `yt-dlp`, `ffmpeg` and
+storage access are already there. To run it anyway:
+
+```
+YTDLP_OTIFY_SETUP=1 source ~/yt-dlp-otify/get.sh
+```
 
 Or, from a clone of this repo:
 
