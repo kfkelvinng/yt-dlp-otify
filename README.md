@@ -13,6 +13,16 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/kfkelvinng/yt-dlp-otify/
 This downloads the scripts to `~/yt-dlp-otify` and runs `setup.sh` and
 `install.sh`. Open a new Termux session afterwards to use the commands.
 
+To update to the latest version later:
+
+```
+source ~/yt-dlp-otify/get.sh
+```
+
+This downloads the latest scripts again, re-runs `setup.sh` and `install.sh`,
+and loads the new commands into the current shell. Running it again never adds
+a second line to `~/.bash_profile`.
+
 Or, from a clone of this repo:
 
 ```
