@@ -7,9 +7,11 @@ Script and utilities for yt-dlp in Android becomes as good as Spotify.
 Quick install (`curl` comes with Termux):
 
 ```
-mkdir -p ~/yt-dlp-otify && cd ~/yt-dlp-otify && for f in setup.sh install.sh ytdlp720.sh; do curl -fsSLO "https://raw.githubusercontent.com/kfkelvinng/yt-dlp-otify/main/$f"; done
-source setup.sh && source install.sh
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/kfkelvinng/yt-dlp-otify/main/get.sh)"
 ```
+
+This downloads the scripts to `~/yt-dlp-otify` and runs `setup.sh` and
+`install.sh`. Open a new Termux session afterwards to use the commands.
 
 Or, from a clone of this repo:
 
